@@ -17,9 +17,9 @@ Here are some ideas to get you started:
 - ⚡ Fun fact: ...
 -->
 
-![My GitHub Stats](https://github-readme-stats.vercel.app/api?username=imsang27&show_icons=true&theme=ambient_gradient)
+![My GitHub Stats](./profile/stats.svg)
 
-![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=imsang27&layout=compact&theme=dark)
+![Top Langs](./profile/top-langs.svg)
 
 [![Tokenphage](https://api.tokenphage.com/badge/imsang27?theme=odometer-claude&mode=dark)](https://github.com/TOKENPHAGE)
 
