@@ -32,8 +32,24 @@
 
 <p>
   <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./profile/badges/dark/claude.svg">
+    <img src="./profile/badges/light/claude.svg" alt="Claude Code">
+  </picture>
+  <picture>
     <source media="(prefers-color-scheme: dark)" srcset="./profile/badges/dark/obsidian.svg">
     <img src="./profile/badges/light/obsidian.svg" alt="Obsidian">
+  </picture>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./profile/badges/dark/git.svg">
+    <img src="./profile/badges/light/git.svg" alt="Git">
+  </picture>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./profile/badges/dark/vscode.svg">
+    <img src="./profile/badges/light/vscode.svg" alt="VS Code">
+  </picture>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./profile/badges/dark/githubactions.svg">
+    <img src="./profile/badges/light/githubactions.svg" alt="GitHub Actions">
   </picture>
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="./profile/badges/dark/jupyter.svg">
