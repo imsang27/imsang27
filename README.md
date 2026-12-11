@@ -21,7 +21,7 @@ Here are some ideas to get you started:
 
 ![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=imsang27&layout=compact&theme=dark)
 
-[![Tokenphage](https://api.tokenphage.com/badge/<your-github-name>?theme=odometer-claude&mode=dark)](https://github.com/TOKENPHAGE)
+[![Tokenphage](https://api.tokenphage.com/badge/imsang27?theme=odometer-claude&mode=dark)](https://github.com/TOKENPHAGE)
 [![Tokenphage](https://api.tokenphage.com/badge/imsang27?theme=claude&mode=dark)](https://github.com/TOKENPHAGE)
 [![Tokenphage](https://api.tokenphage.com/badge/imsang27?theme=grass-claude&mode=dark)](https://github.com/TOKENPHAGE)
 
