@@ -1,6 +1,6 @@
 ### Hi there 👋
 
-선문대학교에서 공부하고 있는 **Sanghyeok**입니다.
+선문대학교에서 공부하고 있는 **Sanghyeok**입니다.<br>
 옵시디언과 AI로 기록을 모으고, 그 기록으로 생각을 넓히는 도구를 만들고 있어요.
 
 > [애니프사들은 코딩을 더 잘할까?](https://www.youtube.com/watch?v=iddwmz_2nzo&ab_channel=%EC%BD%94%EB%94%A9%EC%95%A0%ED%94%8C&t=356)
